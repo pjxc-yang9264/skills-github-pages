@@ -1,7 +1,9 @@
 name: Enable Pages
 
 on:
-  workflow_dispatch:
+  push:
+    paths:
+      - .github/pages-trigger
 
 permissions:
   pages: write
